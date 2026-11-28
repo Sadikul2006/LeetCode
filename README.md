@@ -143,6 +143,7 @@
 | [0070-climbing-stairs](https://github.com/Sadikul2006/LeetCode/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/Sadikul2006/LeetCode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Sadikul2006/LeetCode/tree/master/0119-pascals-triangle-ii) |
+| [0233-number-of-digit-one](https://github.com/Sadikul2006/LeetCode/tree/master/0233-number-of-digit-one) |
 | [0678-valid-parenthesis-string](https://github.com/Sadikul2006/LeetCode/tree/master/0678-valid-parenthesis-string) |
 | [1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible](https://github.com/Sadikul2006/LeetCode/tree/master/1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Sadikul2006/LeetCode/tree/master/3751-total-waviness-of-numbers-in-range-i) |
@@ -163,6 +164,7 @@
 |  |
 | ------- |
 | [0060-permutation-sequence](https://github.com/Sadikul2006/LeetCode/tree/master/0060-permutation-sequence) |
+| [0233-number-of-digit-one](https://github.com/Sadikul2006/LeetCode/tree/master/0233-number-of-digit-one) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Sadikul2006/LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
 ## Enumeration
 |  |
@@ -197,6 +199,7 @@
 | [0149-max-points-on-a-line](https://github.com/Sadikul2006/LeetCode/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sadikul2006/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0223-rectangle-area](https://github.com/Sadikul2006/LeetCode/tree/master/0223-rectangle-area) |
+| [0233-number-of-digit-one](https://github.com/Sadikul2006/LeetCode/tree/master/0233-number-of-digit-one) |
 | [0263-ugly-number](https://github.com/Sadikul2006/LeetCode/tree/master/0263-ugly-number) |
 | [0371-sum-of-two-integers](https://github.com/Sadikul2006/LeetCode/tree/master/0371-sum-of-two-integers) |
 | [0492-construct-the-rectangle](https://github.com/Sadikul2006/LeetCode/tree/master/0492-construct-the-rectangle) |
