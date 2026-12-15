@@ -318,6 +318,7 @@
 | [0022-generate-parentheses](https://github.com/Sadikul2006/LeetCode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Sadikul2006/LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/Sadikul2006/LeetCode/tree/master/0043-multiply-strings) |
+| [0459-repeated-substring-pattern](https://github.com/Sadikul2006/LeetCode/tree/master/0459-repeated-substring-pattern) |
 | [0678-valid-parenthesis-string](https://github.com/Sadikul2006/LeetCode/tree/master/0678-valid-parenthesis-string) |
 | [0831-masking-personal-information](https://github.com/Sadikul2006/LeetCode/tree/master/0831-masking-personal-information) |
 | [0856-score-of-parentheses](https://github.com/Sadikul2006/LeetCode/tree/master/0856-score-of-parentheses) |
@@ -477,4 +478,16 @@
 | ------- |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/Sadikul2006/LeetCode/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [1046-last-stone-weight](https://github.com/Sadikul2006/LeetCode/tree/master/1046-last-stone-weight) |
+## String Matching
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/Sadikul2006/LeetCode/tree/master/0459-repeated-substring-pattern) |
+## Z Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/Sadikul2006/LeetCode/tree/master/0459-repeated-substring-pattern) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/Sadikul2006/LeetCode/tree/master/0459-repeated-substring-pattern) |
 <!---LeetCode Topics End-->
