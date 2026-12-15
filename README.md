@@ -320,6 +320,7 @@
 | [0043-multiply-strings](https://github.com/Sadikul2006/LeetCode/tree/master/0043-multiply-strings) |
 | [0459-repeated-substring-pattern](https://github.com/Sadikul2006/LeetCode/tree/master/0459-repeated-substring-pattern) |
 | [0678-valid-parenthesis-string](https://github.com/Sadikul2006/LeetCode/tree/master/0678-valid-parenthesis-string) |
+| [0796-rotate-string](https://github.com/Sadikul2006/LeetCode/tree/master/0796-rotate-string) |
 | [0831-masking-personal-information](https://github.com/Sadikul2006/LeetCode/tree/master/0831-masking-personal-information) |
 | [0856-score-of-parentheses](https://github.com/Sadikul2006/LeetCode/tree/master/0856-score-of-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/Sadikul2006/LeetCode/tree/master/1021-remove-outermost-parentheses) |
@@ -482,6 +483,7 @@
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/Sadikul2006/LeetCode/tree/master/0459-repeated-substring-pattern) |
+| [0796-rotate-string](https://github.com/Sadikul2006/LeetCode/tree/master/0796-rotate-string) |
 ## Z Algorithm
 |  |
 | ------- |
