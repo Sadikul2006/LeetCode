@@ -119,6 +119,7 @@
 | [1470-shuffle-the-array](https://github.com/Sadikul2006/LeetCode/tree/master/1470-shuffle-the-array) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/Sadikul2006/LeetCode/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1590-make-sum-divisible-by-p](https://github.com/Sadikul2006/LeetCode/tree/master/1590-make-sum-divisible-by-p) |
+| [1664-ways-to-make-a-fair-array](https://github.com/Sadikul2006/LeetCode/tree/master/1664-ways-to-make-a-fair-array) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Sadikul2006/LeetCode/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Sadikul2006/LeetCode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1732-find-the-highest-altitude](https://github.com/Sadikul2006/LeetCode/tree/master/1732-find-the-highest-altitude) |
@@ -538,5 +539,6 @@
 |  |
 | ------- |
 | [1590-make-sum-divisible-by-p](https://github.com/Sadikul2006/LeetCode/tree/master/1590-make-sum-divisible-by-p) |
+| [1664-ways-to-make-a-fair-array](https://github.com/Sadikul2006/LeetCode/tree/master/1664-ways-to-make-a-fair-array) |
 | [1732-find-the-highest-altitude](https://github.com/Sadikul2006/LeetCode/tree/master/1732-find-the-highest-altitude) |
 <!---LeetCode Topics End-->
