@@ -148,6 +148,7 @@
 | [3898-find-the-degree-of-each-vertex](https://github.com/Sadikul2006/LeetCode/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3925-concatenate-array-with-reverse](https://github.com/Sadikul2006/LeetCode/tree/master/3925-concatenate-array-with-reverse) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Sadikul2006/LeetCode/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Sadikul2006/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/Sadikul2006/LeetCode/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 ## Dynamic Programming
 |  |
@@ -541,4 +542,5 @@
 | [1590-make-sum-divisible-by-p](https://github.com/Sadikul2006/LeetCode/tree/master/1590-make-sum-divisible-by-p) |
 | [1664-ways-to-make-a-fair-array](https://github.com/Sadikul2006/LeetCode/tree/master/1664-ways-to-make-a-fair-array) |
 | [1732-find-the-highest-altitude](https://github.com/Sadikul2006/LeetCode/tree/master/1732-find-the-highest-altitude) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Sadikul2006/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
