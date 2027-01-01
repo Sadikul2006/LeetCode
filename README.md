@@ -473,6 +473,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Sadikul2006/LeetCode/tree/master/0278-first-bad-version) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Sadikul2006/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Game Theory
 |  |
@@ -581,4 +582,8 @@
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/Sadikul2006/LeetCode/tree/master/0912-sort-an-array) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Sadikul2006/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
