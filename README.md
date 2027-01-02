@@ -111,6 +111,7 @@
 | [0883-projection-area-of-3d-shapes](https://github.com/Sadikul2006/LeetCode/tree/master/0883-projection-area-of-3d-shapes) |
 | [0908-smallest-range-i](https://github.com/Sadikul2006/LeetCode/tree/master/0908-smallest-range-i) |
 | [0912-sort-an-array](https://github.com/Sadikul2006/LeetCode/tree/master/0912-sort-an-array) |
+| [0932-beautiful-array](https://github.com/Sadikul2006/LeetCode/tree/master/0932-beautiful-array) |
 | [0976-largest-perimeter-triangle](https://github.com/Sadikul2006/LeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [1046-last-stone-weight](https://github.com/Sadikul2006/LeetCode/tree/master/1046-last-stone-weight) |
 | [1200-minimum-absolute-difference](https://github.com/Sadikul2006/LeetCode/tree/master/1200-minimum-absolute-difference) |
@@ -242,6 +243,7 @@
 | [0836-rectangle-overlap](https://github.com/Sadikul2006/LeetCode/tree/master/0836-rectangle-overlap) |
 | [0883-projection-area-of-3d-shapes](https://github.com/Sadikul2006/LeetCode/tree/master/0883-projection-area-of-3d-shapes) |
 | [0908-smallest-range-i](https://github.com/Sadikul2006/LeetCode/tree/master/0908-smallest-range-i) |
+| [0932-beautiful-array](https://github.com/Sadikul2006/LeetCode/tree/master/0932-beautiful-array) |
 | [0976-largest-perimeter-triangle](https://github.com/Sadikul2006/LeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/Sadikul2006/LeetCode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1266-minimum-time-visiting-all-points](https://github.com/Sadikul2006/LeetCode/tree/master/1266-minimum-time-visiting-all-points) |
@@ -503,6 +505,7 @@
 | [0191-number-of-1-bits](https://github.com/Sadikul2006/LeetCode/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Sadikul2006/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0912-sort-an-array](https://github.com/Sadikul2006/LeetCode/tree/master/0912-sort-an-array) |
+| [0932-beautiful-array](https://github.com/Sadikul2006/LeetCode/tree/master/0932-beautiful-array) |
 ## Database
 |  |
 | ------- |
